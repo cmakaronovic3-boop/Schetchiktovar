@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Подготовить проект (если загружен spend-tracker.zip, распаковать его)
+      - name: Подготовить проект (если загружен project.zip, распаковать его)
         run: |
           PROJ=.
           if [ -f project.zip ]; then unzip -q -o project.zip -d proj; PROJ=proj; fi
